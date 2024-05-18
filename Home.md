@@ -26,6 +26,7 @@ Tips:
 
 ### Get creative with questions
 - What color are you today?
+- What music genre represents your mode today?
 - What temperature are you today?
 - What is a simple pleasure you enjoyed this week?
 - Name something you learned in the last week
