@@ -5,8 +5,8 @@ Tips:
 
 - **Keep it SHORT!**, this is just an introduction to bring members together. Be mindful to spend most of your time and effort on the Grand Tour.
 - **Go for QUANTITY, not quality**, be creative and encourage wild ideas.
-- **Be visual**, use sticky notes, drawing utensils, and images.
-- **Be active**, and build on each other's ideas!
+- **Be VISUAL**, use sticky notes, drawing utensils, and images.
+- **Be ACTIVE**, and build on each other's ideas!
 
 ### Self Introduction
 - [[Name/What is the meaning?/ How does it reflect you?]]
