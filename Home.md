@@ -37,6 +37,7 @@ Welcome to the IdeaSpark!
 # Wrap Up
 
 ### Link Back to yourself
+Share "the Most Important Sentence in the World!"
 
 ### Share with your peer
 - [[1 Glow and 1 Grow]]
