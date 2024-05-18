@@ -2,18 +2,18 @@ Welcome to the IdeaSpark!
 
 # Kick-off
 
-## Self Introduction
--[[Name/What is the meaning?/ How does it reflect you?]]
--[[Find an Object that represents you]]
--[[Find 5 images that expresses you]]
--[[What 3 words would your best friends use to describe you?]]
--[[What is somethning unique about you?]]
+### Self Introduction
+- [[Name/What is the meaning?/ How does it reflect you?]]
+- [[Find an Object that represents you]]
+- [[Find 5 images that expresses you]]
+- [[What 3 words would your best friends use to describe you?]]
+- [[What is something unique about you?]]
 
-## Team Building
+### Team Building
 - [[Find 3 things in common with your pair]]
 - [[1 Lie and 4 Truths]]
 
-## Fun Games
+### Fun Games
 - [[Gyoza Janken]]
 - [[Making Japanese Names]]
 - [[Build stories!]]
@@ -27,5 +27,25 @@ Welcome to the IdeaSpark!
 - What is something you came across recently that gave you hope or inspiration?
 - If you could choose your age forever, what age would you choose and why?
 - If you were a weather report, what would your forecast be?
-- If you could change one thing about your surrounding, what would it be?
--
+- If you could change one thing about your surroundings, what would it be?
+- If you were a vegetable, what would you be?
+- What is the best piece of advice you've ever been given?
+- If you were to create a slogan for your life, what would it be?
+
+### Warm-up for Grand Tour
+
+# Wrap Up
+
+### Link Back to yourself
+
+### Share with your peer
+- [[1 Glow and 1 Grow]]
+- [[Summary of the session in 3 Keywords]]
+- [[Key takeaways & Appreciation]]
+- [[Take a picture]]
+
+### Praise
+[[Role Model Awards weekly or monthly]]
+
+### Ask: What is the next step?
+
