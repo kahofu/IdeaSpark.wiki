@@ -1,3 +1,6 @@
+ 1. **Write a sentence or two in the Post-it notes for the "Key takeaways & Appreciation" in the session**  
+ 2. **Share and Reflect with your peers**
+
 ### Guides
 #### Sentence Starters
 - I really like that...
