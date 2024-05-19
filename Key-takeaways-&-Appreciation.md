@@ -31,13 +31,13 @@
 - What is one thing you would like to change about the session?
 
 #### Alternative responses
-- Create a slogan for the session and explain why you chose this
-- Illustrate a cover that summarizes the session
-- Write a feasible solution for a problem you have discovered in the session
-- Give 3 reasons why this session should be done for many other people in the future
-- Create a theme song with lyrics for the session
-- Create an award for this session. Explain the award and why this session received it
-- Write a letter for one of the participants
-- Make a comic strip of the session
-- Make a timeline of the major events in the session
-- List 3 interesting/ "expensive" words or phrases you learned from the session. Tell why each word or phrase is interesting for you
+- Create a slogan for the session and explain why you chose this.
+- Illustrate a cover that summarizes the session.
+- Write a feasible solution for a problem you have discovered in the session.
+- Give 3 reasons why this session should be done for many other people in the future.
+- Create a theme song with lyrics for the session.
+- Create an award for this session. Explain the award and why this session received it.
+- Write a letter for one of the participants.
+- Make a comic strip of the session.
+- Make a timeline of the major events in the session.
+- List 3 interesting/ "expensive" words or phrases you learned from the session. Tell why each word or phrase is interesting for you.
