@@ -50,7 +50,7 @@ Tips:
 - [[1 Glow and 1 Grow]]
 - [[Summarize in 3 Keywords]]
 - [[Key takeaways & Appreciation]]
-- [[Take a picture]]
+- Take a group picture
 
 ### Praise
 [[Role Model Awards weekly or monthly]]
