@@ -15,7 +15,8 @@
 - I love to see you ...
 - You have been such a shining star in ...
 - You are really good at ...
-(Advanced Tip: Keep his/her name secret until the end)
+
+**(Advanced Tip: Keep his/her name secret until the end)**
 
 #### Questions to consider
 - What is the best memory with him/her?
