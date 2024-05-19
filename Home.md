@@ -9,11 +9,11 @@ Tips:
 - **Be ACTIVE**, and build on each other's ideas!
 
 ### Self Introduction
-- [[Name/What is the meaning?/ How does it reflect you?]]
+- Name/What is the meaning?/ How does it reflect you?
+- What 3 words would your best friends use to describe you?
+- What is something unique about you?
 - [[Find an Object that represents you]]
 - [[Find 5 images that expresses you]]
-- [[What 3 words would your best friends use to describe you?]]
-- [[What is something unique about you?]]
 
 ### Team Building
 - [[Find 3 things in common with your pair]]
@@ -47,10 +47,10 @@ Tips:
 [[Share "the Most Important Sentence in the World!"]]
 
 ### Share with your peer
-- [[Glow and Grow]]
-- [[Summarize in 3 Keywords]]
-- [[Key takeaways & Appreciation]]
 - Take a group picture
+- [[Glow and Grow]]
+- [[3 Keys]]
+- [[Key takeaways & Appreciation]]
 
 ### Praise
 [[Role Model Awards weekly or monthly]]
