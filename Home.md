@@ -17,7 +17,7 @@ Tips:
 
 ### Team Building
 - [[Find 3 things in common with your pair]]
-- [[1 Lie and 4 Truths]]
+- [[2 Truths and a Lie]]
 
 ### Fun Games
 - [[Gyoza Janken]]
