@@ -48,7 +48,7 @@ Tips:
 
 ### Share with your peer
 - [[1 Glow and 1 Grow]]
-- [[Summary of the session in 3 Keywords]]
+- [[Summarize in 3 Keywords]]
 - [[Key takeaways & Appreciation]]
 - [[Take a picture]]
 
