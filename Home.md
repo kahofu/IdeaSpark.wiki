@@ -47,7 +47,7 @@ Tips:
 [[Share "the Most Important Sentence in the World!"]]
 
 ### Share with your peer
-- [[1 Glow and 1 Grow]]
+- [[Glow and Grow]]
 - [[Summarize in 3 Keywords]]
 - [[Key takeaways & Appreciation]]
 - Take a group picture
