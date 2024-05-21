@@ -7,7 +7,7 @@
 Duration: 5-15 min
 
 ### Guides
-#### Statement topic ideas
+#### Topic ideas
 - Siblings/ Families
 - Where you were born/ raised/ lived
 - School life
