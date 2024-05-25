@@ -1,3 +1,6 @@
+
+<img width="170" alt="image" src="https://github.com/kahofu/IdeaSpark/assets/170149834/b527253c-67d3-4c2e-a930-fafc2a007960">
+
 1. **Share 1 thing that was impressive and memorable (Glow) in a few words**
 2. **Share 1 thing that could be done differently (Grow) in a few words**   ( It can be about you or others )
 
