@@ -9,25 +9,23 @@ Tips:
 - **Be ACTIVE**, and build on each other's ideas!
 
 ### Self Introduction
+**(Questions)**
 - Name/What is the meaning?/ How does it reflect you?
-- What 3 words would your best friends use to describe you?
+- What are you excited about in this session?
 - What is something unique about you?
+
+**(Activities)**
 - [[Find an Object that represents you]]
 - [[Find 5 images that expresses you]]
 
-### Team Building
+### Team Building Activities
 - [[Find 3 things in common with your pair]]
 - [[2 Truths and a Lie]]
 
-### Fun Games
-- [[Gyoza Janken]]
-- [[Making Japanese Names]]
-- [[Build stories!]]
-
-### Get creative with questions
+### Creative Chat
 - What color are you today?
 - What music genre represents your mode today?
-- What temperature are you today?
+- What temperature are you at today?
 - What is a simple pleasure you enjoyed this week?
 - Name something you learned in the last week
 - What is one fear you would like to conquer?
@@ -40,20 +38,20 @@ Tips:
 - If you were to create a slogan for your life, what would it be?
 
 ### Warm-up for Grand Tour
+- [[Introduce the topic with questions!]]
 
 # Wrap Up
-
-### Link Back to yourself
-[[Share "the Most Important Sentence in the World!"]]
-
+## Debriefing
 ### Share with your peer
 - Take a group picture
-- [[Glow and Grow]]
-- [[3 Keys]]
-- [[Key takeaways & Appreciation]]
-
+- Reflect by [[Glow and Grow]]
+- Reflect by [[3 Keys]]
+- Reflect by [[Key takeaways & Appreciation]]
 ### Praise
-[[Role Model Awards weekly or monthly]]
+- [[Role Model Awards]]
 
-### Ask: What is the next step?
+## Ask: What is the next step?
+### Link Back to yourself
+- [[Share "the Most Important Sentence in the World!"]]
+
 
