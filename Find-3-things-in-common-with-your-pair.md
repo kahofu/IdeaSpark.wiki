@@ -3,5 +3,3 @@
 3. **Share with the team**
 
 Duration: 5-10 min
-
-### Guides
