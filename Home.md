@@ -1,6 +1,8 @@
 **Welcome to the IdeaSpark!**
 
-![image](https://github.com/kahofu/IdeaSpark/assets/170149834/54956862-ed7e-4ae9-8ce5-7bb942800ede)
+<div align="center">
+<img src="https://github.com/kahofu/IdeaSpark/assets/170149834/54956862-ed7e-4ae9-8ce5-7bb942800ede"/>
+</div>
 
 
 # Kick-off
