@@ -1,4 +1,7 @@
-Welcome to the IdeaSpark!
+**Welcome to the IdeaSpark!**
+
+![image](https://github.com/kahofu/IdeaSpark/assets/170149834/54956862-ed7e-4ae9-8ce5-7bb942800ede)
+
 
 # Kick-off
 Tips:
@@ -37,9 +40,6 @@ Tips:
 - What is the best piece of advice you've ever been given?
 - If you were to create a slogan for your life, what would it be?
 
-### Warm-up for Grand Tour
-- [[Introduce the topic with questions!]]
-
 # Wrap Up
 ## Debriefing
 ### Share with your peer
@@ -51,7 +51,6 @@ Tips:
 - [[Role Model Awards]]
 
 ## Ask: What is the next step?
-### Link Back to yourself
-- [[Share "the Most Important Sentence in the World!"]]
+
 
 
