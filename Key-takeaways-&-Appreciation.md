@@ -1,3 +1,6 @@
+
+<img width="170" alt="image" src="https://github.com/kahofu/IdeaSpark/assets/170149834/5d501b02-f7da-4e9d-89f1-4d924e70c356">
+
  1. **Write a sentence or two in the Post-it notes for the "Key takeaways & Appreciation" in the session**  
  2. **Share and Reflect with your peers**
 
