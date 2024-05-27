@@ -3,4 +3,4 @@
 1. **Find a special object around you**
 2. **Tell a story about it with your team**
 
-Duration: 3 min~
+Duration: 3-5 min
