@@ -8,7 +8,7 @@
 
 (Presentation)
 
-3. **Read the message and Praise them in front of other team members**
+3. **Read the message and Praise them in front of other members**
 
 
 ### Guides
