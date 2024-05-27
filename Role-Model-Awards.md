@@ -21,7 +21,7 @@
 - I love the way ...
 - I appreciate ...
 
-**(Advanced Tip: Keep his/her name secret until the end)**
+**(*Advanced Tip: Keep his/her name secret until the end)**
 
 #### Questions to consider
 - What is the best memory with him/her?
