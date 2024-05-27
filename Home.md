@@ -21,7 +21,7 @@ Tips:
 
 **(Activities)**
 - [[Find an Object that represents you]]
-- [[Find 5 images that expresses you (Online)]]
+- [[Find 5 images that expresses you]]
 
 ### Team Building Activities
 - [[Find 3 things in common with your pair]]
